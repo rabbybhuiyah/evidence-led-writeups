@@ -254,6 +254,9 @@ that would ship as literal asterisks.
 - `templates/article-outline.md` — the five-block skeleton with fill-in prompts.
 - `scripts/writeup_lint.py` — the scorer described in Step 6.
 
+Published at `github.com/rabbybhuiyah/evidence-led-writeups`; keep the two in
+step when editing, and re-export with LF line endings.
+
 ## Verification
 
 Run the linter, then read it aloud. If two consecutive paragraphs have the same
